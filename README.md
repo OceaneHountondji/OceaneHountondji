@@ -13,8 +13,8 @@ Bienvenue sur mon profil GitHub !
 #### 🤖 Machine Learning
 - [Prédiction de la consommation d'énergie des clients d'ENGIE](https://github.com/OceaneHountondji/prediction-de-la-consommation-d-energie)
 
-#### 🛠️ Technologies
-Python · R · SQL · SAS · Excel · Power BI 
+#### 🛠️ Outils
+Python · Jupyter Notebook · R · SQL · SAS · Excel · Power BI 
 
 #### 📫 Contact
 - LinkedIn :  https://www.linkedin.com/in/oceanehountondji/
